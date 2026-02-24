@@ -1,0 +1,208 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Your Cart - Chuks Kitchen</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar-explore">
+        <div class="nav-container-explore">
+            <div class="logo">Chuks Kitchen</div>
+            
+            <!-- Desktop Menu -->
+            <div class="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="explore.html" class="nav-link">Explore</a>
+                <a href="cart.html" class="nav-link active">My Orders</a>
+                <a href="#" class="nav-link">Account</a>
+            </div>
+            
+            <!-- Login Button -->
+            <a href="login.html" class="btn-login">Login</a>
+            
+            <!-- Mobile Menu Toggle -->
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="index.html" class="mobile-nav-link">Home</a>
+            <a href="explore.html" class="mobile-nav-link">Explore</a>
+            <a href="cart.html" class="mobile-nav-link active">My Orders</a>
+            <a href="#" class="mobile-nav-link">Account</a>
+        </div>
+    </nav>
+
+    <!-- Cart Section -->
+    <section class="cart-section">
+        <div class="cart-container">
+            <h1 class="cart-title">Your Cart</h1>
+
+            <!-- Cart Items List -->
+            <div class="cart-items" id="cartItems">
+                <!-- Cart Item 1 -->
+                <div class="cart-item">
+                    <div class="cart-item-image">
+                        <img src="https://i.postimg.cc/Jh1s7XrQ/Screenshot-20260212-213949.jpg" alt="Jollof Rice & Fried Chicken">
+                    </div>
+                    <div class="cart-item-details">
+                        <h3 class="cart-item-title">Jollof Rice & Fried Chicken</h3>
+                        <p class="cart-item-description">With plantain, extra pepper sauce</p>
+                    </div>
+                    <div class="cart-item-controls">
+                        <button class="quantity-btn minus-btn">−</button>
+                        <span class="quantity">1</span>
+                        <button class="quantity-btn plus-btn">+</button>
+                    </div>
+                    <div class="cart-item-price">
+                        <span class="price">₦3,500</span>
+                    </div>
+                    <button class="remove-btn">×</button>
+                </div>
+
+                <!-- Cart Item 2 -->
+                <div class="cart-item">
+                    <div class="cart-item-image">
+                        <img src="https://i.postimg.cc/Jh1s7XrQ/Screenshot-20260212-213949.jpg" alt="Jollof Rice & Fried Chicken">
+                    </div>
+                    <div class="cart-item-details">
+                        <h3 class="cart-item-title">Jollof Rice & Fried Chicken</h3>
+                        <p class="cart-item-description">With plantain, extra pepper sauce</p>
+                    </div>
+                    <div class="cart-item-controls">
+                        <button class="quantity-btn minus-btn">−</button>
+                        <span class="quantity">1</span>
+                        <button class="quantity-btn plus-btn">+</button>
+                    </div>
+                    <div class="cart-item-price">
+                        <span class="price">₦3,500</span>
+                    </div>
+                    <button class="remove-btn">×</button>
+                </div>
+
+                <!-- Cart Item 3 -->
+                <div class="cart-item">
+                    <div class="cart-item-image">
+                        <img src="https://i.postimg.cc/Jh1s7XrQ/Screenshot-20260212-213949.jpg" alt="Jollof Rice & Fried Chicken">
+                    </div>
+                    <div class="cart-item-details">
+                        <h3 class="cart-item-title">Jollof Rice & Fried Chicken</h3>
+                        <p class="cart-item-description">With plantain, extra pepper sauce</p>
+                    </div>
+                    <div class="cart-item-controls">
+                        <button class="quantity-btn minus-btn">−</button>
+                        <span class="quantity">1</span>
+                        <button class="quantity-btn plus-btn">+</button>
+                    </div>
+                    <div class="cart-item-price">
+                        <span class="price">₦3,500</span>
+                    </div>
+                    <button class="remove-btn">×</button>
+                </div>
+
+                <!-- Cart Item 4 -->
+                <div class="cart-item">
+                    <div class="cart-item-image">
+                        <img src="https://i.postimg.cc/Jh1s7XrQ/Screenshot-20260212-213949.jpg" alt="Jollof Rice & Fried Chicken">
+                    </div>
+                    <div class="cart-item-details">
+                        <h3 class="cart-item-title">Jollof Rice & Fried Chicken</h3>
+                        <p class="cart-item-description">With plantain, extra pepper sauce</p>
+                    </div>
+                    <div class="cart-item-controls">
+                        <button class="quantity-btn minus-btn">−</button>
+                        <span class="quantity">1</span>
+                        <button class="quantity-btn plus-btn">+</button>
+                    </div>
+                    <div class="cart-item-price">
+                        <span class="price">₦3,500</span>
+                    </div>
+                    <button class="remove-btn">×</button>
+                </div>
+            </div>
+
+            <!-- Add More Items Link -->
+            <div class="add-more-link">
+                <a href="explore.html" class="link-blue">+ Add more items from Chuks Kitchen</a>
+            </div>
+
+            <!-- Cart Summary -->
+            <div class="cart-summary">
+                <div class="summary-row">
+                    <span>Subtotal:</span>
+                    <span class="summary-value" id="subtotal">₦14,000</span>
+                </div>
+                <div class="summary-row">
+                    <span>Delivery Fee:</span>
+                    <span class="summary-value">₦1,500</span>
+                </div>
+                <div class="summary-row total-row">
+                    <span>Total:</span>
+                    <span class="summary-value" id="total">₦15,500</span>
+                </div>
+                <button class="btn btn-primary btn-full checkout-btn">Proceed to Checkout</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <!-- Brand Column -->
+            <div class="footer-brand">
+                <h3 class="footer-logo">Chuks Kitchen</h3>
+                <p class="footer-tagline">
+                    Bringing the authentic flavors of Nigerian home cooking to your table, with passion and care.
+                </p>
+                <p class="footer-copyright">© 2020 Lift Media. All rights reserved.</p>
+            </div>
+
+            <!-- Quick Links Column -->
+            <div class="footer-column">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="explore.html">Explore</a></li>
+                    <li><a href="cart.html">My Order</a></li>
+                    <li><a href="#">Account</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact Column -->
+            <div class="footer-column">
+                <h4>Contact Us</h4>
+                <ul>
+                    <li>+234 801 234 5678</li>
+                    <li>hello@chukskitchen.com</li>
+                    <li>123 Taste Blvd, Lagos, Nigeria</li>
+                </ul>
+            </div>
+
+            <!-- Social Media Column -->
+            <div class="footer-column">
+                <h4>Follow Us</h4>
+                <ul>
+                    <li><a href="#">Facebook</a></li>
+                    <li><a href="#">Twitter</a></li>
+                    <li><a href="#">LinkedIn</a></li>
+                    <li><a href="#">Instagram</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Scroll to Top Button -->
+        <button class="scroll-top" id="scrollTop">↑</button>
+    </footer>
+
+    <script src="script.js"></script>
+    <script src="cart.js"></script>
+</body>
+</html>

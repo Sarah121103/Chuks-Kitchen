@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore Menu - Chuks Kitchen</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Navigation -->
+    <nav class="navbar-explore">
+        <div class="nav-container-explore">
+            <div class="logo">Chuks Kitchen</div>
+            
+            <!-- Desktop Menu -->
+            <div class="nav-menu">
+                <a href="index.html" class="nav-link">Home</a>
+                <a href="explore.html" class="nav-link active">Explore</a>
+                <a href="#" class="nav-link">My Orders</a>
+                <a href="#" class="nav-link">Account</a>
+            </div>
+            
+            <!-- Login Button -->
+            <a href="login.html" class="btn-login">Login</a>
+            
+            <!-- Mobile Menu Toggle -->
+            <button class="menu-toggle" id="menuToggle">
+                <span></span>
+                <span></span>
+                <span></span>
+            </button>
+        </div>
+        
+        <!-- Mobile Menu -->
+        <div class="mobile-menu" id="mobileMenu">
+            <a href="index.html" class="mobile-nav-link">Home</a>
+            <a href="explore.html" class="mobile-nav-link active">Explore</a>
+            <a href="#" class="mobile-nav-link">My Orders</a>
+            <a href="#" class="mobile-nav-link">Account</a>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="explore-hero">
+        <div class="explore-hero-overlay">
+            <div class="explore-hero-content">
+                <h1 class="explore-hero-title">The Heart of Nigerian Home Cooking</h1>
+                <p class="explore-hero-subtitle">Handcrafted with passion, delivered with care.</p>
+                <button class="btn btn-primary">Discover what's new</button>
+            </div>
+        </div>
+        
+        <!-- Search Bar -->
+        <div class="search-container">
+            <div class="search-wrapper">
+                <span class="search-icon">🔍</span>
+                <input type="text" class="search-input" placeholder="What are you craving for today?">
+            </div>
+        </div>
+    </section>
+
+    <!-- Popular Categories Section -->
+    <section class="categories-section">
+        <div class="container">
+            <h2 class="section-title">Popular Categories</h2>
+            
+            <div class="categories-grid">
+                <!-- Category Card 1 -->
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="https://i.postimg.cc/kGM6jtHk/Screenshot-20260212-213807.jpg " alt="Jollof Delights">
+                    </div>
+                    <h3 class="category-name">Jollof Delights</h3>
+                </div>
+
+                <!-- Category Card 2 -->
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="https://i.postimg.cc/hv3LTrGw/Screenshot-20260212-225043.jpg" alt="Swallow & Soups">
+                    </div>
+                    <h3 class="category-name">Fried Rice</h3>
+                </div>
+
+                <!-- Category Card 3 -->
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1555939594-58d7cb561ad1?w=500&q=80" alt="Grills & BBQ">
+                    </div>
+                    <h3 class="category-name">Grills & BBQ</h3>
+                </div>
+
+                <!-- Category Card 4 -->
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1587314168485-3236d6710814?w=500&q=80" alt="Sweet Treats">
+                    </div>
+                    <h3 class="category-name">Sweet Treats</h3>
+                </div>
+
+                <!-- Category Card 5 -->
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?w=500&q=80" alt="Jollof Delights">
+                    </div>
+                    <h3 class="category-name">Swallow & Soups</h3>
+                </div>
+
+                <!-- Category Card 6 -->
+                <div class="category-card">
+                    <div class="category-image">
+                        <img src="https://i.postimg.cc/FR656MCQ/Screenshot-20260212-214039.jpg" alt="Jollof Delights">
+                    </div>
+                    <h3 class="category-name">Suya</h3>
+                </div>
+            </div>
+
+            <div class="view-all-link">
+                <a href="#" class="link-blue">View All Categories</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chef's Specials Section -->
+    <section class="specials-section">
+        <div class="container">
+            <h2 class="section-title">Chef's Specials</h2>
+            
+            <div class="specials-grid">
+                <!-- Special Item 1 -->
+                <div class="special-card">
+                    <div class="special-image">
+                        <img src="https://i.postimg.cc/HxvchLCr/Screenshot-20260212-213915.jpg " alt="Spicy Tilapia Pepper Soup">
+                    </div>
+                    <div class="special-content">
+                        <h3 class="special-title">Spicy Tilapia Pepper Soup</h3>
+                        <p class="special-description">A comforting and spicy soup with tender tilapia fish, a true Nigerian delicacy.</p>
+                        <div class="special-footer">
+                            <span class="special-price">₦10,000</span>
+                            <button class="btn btn-primary btn-add-cart">Add to cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Special Item 2 -->
+                <div class="special-card">
+                    <div class="special-image">
+                        <img src="https://i.postimg.cc/Jh1s7XrQ/Screenshot-20260212-213949.jpg" alt="Jollof Rice & Fried Chicken">
+                    </div>
+                    <div class="special-content">
+                        <h3 class="special-title">Jollof Rice & Fried Chicken</h3>
+                        <p class="special-description">Our signature Jollof rice, cooked to perfection, served with succulent fried chicken.</p>
+                        <div class="special-footer">
+                            <span class="special-price">₦8,500</span>
+                            <button class="btn btn-primary btn-add-cart">Add to cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Special Item 3 -->
+                <div class="special-card">
+                    <div class="special-image">
+                        <img src="https://i.postimg.cc/YC76gh2W/Screenshot-20260212-214008.jpg " alt="African Treats">
+                    </div>
+                    <div class="special-content">
+                        <h3 class="special-title">African Treats</h3>
+                        <p class="special-description">African treats baked to perfection for your sweet tooth.</p>
+                        <div class="special-footer">
+                            <span class="special-price">₦11,000</span>
+                            <button class="btn btn-primary btn-add-cart">Add to cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Special Item 4 -->
+                <div class="special-card">
+                    <div class="special-image">
+                        <img src="https://images.unsplash.com/photo-1604329760661-e71dc83f8f26?w=500&q=80" alt="Vegetable Soup & Poundo">
+                    </div>
+                    <div class="special-content">
+                        <h3 class="special-title">Vegetable Soup & Poundo</h3>
+                        <p class="special-description">Our mouth watering vegetable soup paired with smooth poundo yam and assorted meat.</p>
+                        <div class="special-footer">
+                            <span class="special-price">₦9,500</span>
+                            <button class="btn btn-primary btn-add-cart">Add to cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Special Item 5 -->
+                <div class="special-card">
+                    <div class="special-image">
+                        <img src="https://images.unsplash.com/photo-1596560548464-f010549b84d7?w=500&q=80" alt="Jollof Rice & Fried Chicken">
+                    </div>
+                    <div class="special-content">
+                        <h3 class="special-title">Chinese Fried Rice</h3>
+                        <p class="special-description">Our savory chinese fried rice, cooked with the best chinese spice.</p>
+                        <div class="special-footer">
+                            <span class="special-price">₦7,000</span>
+                            <button class="btn btn-primary btn-add-cart">Add to cart</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Special Item 6 -->
+                <div class="special-card">
+                    <div class="special-image">
+                        <img src="https://i.postimg.cc/6pKrRy64/Screenshot_20260212_213928.jpg" alt="Egusi Soup & Pounded Yam">
+                    </div>
+                    <div class="special-content">
+                        <h3 class="special-title">Egusi Soup & Pounded Yam</h3>
+                        <p class="special-description">Rich and savory Egusi soup with assorted meats, paired with freshly pounded yam.</p>
+                        <div class="special-footer">
+                            <span class="special-price">₦9,500</span>
+                            <button class="btn btn-primary btn-add-cart">Add to cart</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="view-all-link">
+                <a href="#" class="link-blue">View All Specials</a>
+            </div>
+        </div>
+    </section>
+
+    <!-- Promo Banner -->
+    <section class="promo-banner">
+        <div class="promo-overlay">
+            <div class="promo-content">
+                <h2 class="promo-title">Introducing Our New Menu Additions!</h2>
+                <p class="promo-text">Explore exciting new dishes, crafted with the freshest ingredients and authentic Nigerian flavors. Limited time offer!</p>
+                <button class="btn btn-primary">Discover what's new</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <!-- Brand Column -->
+            <div class="footer-brand">
+                <h3 class="footer-logo">Chuks Kitchen</h3>
+                <p class="footer-tagline">
+                    Bringing the authentic flavors of Nigerian home cooking to your table, with passion and care.
+                </p>
+                <p class="footer-copyright">© 2020 Lift Media. All rights reserved.</p>
+            </div>
+
+            <!-- Quick Links Column -->
+            <div class="footer-column">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="explore.html">Explore</a></li>
+                    <li><a href="#">My Order</a></li>
+                    <li><a href="#">Account</a></li>
+                    <li><a href="#">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact Column -->
+            <div class="footer-column">
+                <h4>Contact Us</h4>
+                <ul>
+                    <li>+234 801 234 5678</li>
+                    <li>hello@chukskitchen.com</li>
+                    <li>123 Taste Blvd, Lagos, Nigeria</li>
+                </ul>
+            </div>
+
+            <!-- Social Media Column -->
+            <div class="footer-column">
+                <h4>Follow Us</h4>
+                <ul>
+                    <li><a href="#">Facebook</a></li>
+                    <li><a href="#">Twitter</a></li>
+                    <li><a href="#">LinkedIn</a></li>
+                    <li><a href="#">Instagram</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Scroll to Top Button -->
+        <button class="scroll-top" id="scrollTop">↑</button>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

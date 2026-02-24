@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Chuks Kitchen</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body class="auth-page">
+    <div class="auth-container">
+        <!-- Left Side - Hero Section with Overlay -->
+        <div class="auth-hero">
+            <div class="auth-hero-overlay">
+                <div class="auth-hero-content">
+                    <h1 class="auth-hero-title">Chuks Kitchen</h1>
+                    <p class="auth-hero-text">
+                        Your journey to delicious, authentic Nigerian meals starts here. Sign up or log in to order your favorites today!
+                    </p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Right Side - Login Form -->
+        <div class="auth-form-container">
+            <div class="auth-form-wrapper">
+                <!-- Logo -->
+                <div class="auth-logo">Chuks Kitchen</div>
+                
+                <!-- Form Title -->
+                <h2 class="auth-form-title">Login your Account</h2>
+
+                <!-- Login Form -->
+                <form class="auth-form" id="loginForm">
+                    <!-- Email/Phone Input -->
+                    <div class="form-group">
+                        <label for="emailPhone">Email or phone number</label>
+                        <div class="input-wrapper">
+                            <span class="input-icon">📧</span>
+                            <input 
+                                type="text" 
+                                id="emailPhone" 
+                                placeholder="name@gmail.com"
+                                required
+                            >
+                        </div>
+                    </div>
+
+                    <!-- Password Input -->
+                    <div class="form-group">
+                        <label for="password">Password</label>
+                        <div class="input-wrapper">
+                            <span class="input-icon">🔒</span>
+                            <input 
+                                type="password" 
+                                id="password" 
+                                placeholder="******"
+                                required
+                            >
+                            <button type="button" class="toggle-password" data-target="password">
+                                👁️
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Forgot Password Link -->
+                    <div class="form-link-right">
+                        <a href="#" class="link-blue">Forgot Password?</a>
+                    </div>
+
+                    <!-- Submit Button -->
+                    <button type="submit" class="btn btn-primary btn-full">Continue</button>
+
+                    <!-- Divider -->
+                    <div class="divider">
+                        <span>Or continue with</span>
+                    </div>
+
+                    <!-- Social Login Buttons -->
+                    <div class="social-buttons">
+                        <button type="button" class="btn-social btn-google">
+                            <img src="https://www.google.com/favicon.ico" alt="Google" class="social-icon">
+                            Continue with Google
+                        </button>
+                        <button type="button" class="btn-social btn-apple">
+                            <span class="social-icon">🍎</span>
+                            Continue with Apple
+                        </button>
+                    </div>
+
+                    <!-- Sign Up Link -->
+                    <div class="form-footer">
+                        <p>Don't have an account? <a href="signup.html" class="link-blue">Create an account</a></p>
+                    </div>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="footer-container">
+            <!-- Brand Column -->
+            <div class="footer-brand">
+                <h3 class="footer-logo">Chuks Kitchen</h3>
+                <p class="footer-tagline">
+                    Bringing the authentic flavors of Nigerian home cooking to your table, with passion and care.
+                </p>
+                <p class="footer-copyright">© 2020 Lift Media. All rights reserved.</p>
+            </div>
+
+            <!-- Quick Links Column -->
+            <div class="footer-column">
+                <h4>Quick Links</h4>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Explore</a></li>
+                    <li><a href="menu.html">My Order</a></li>
+                    <li><a href="account.html">Account</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact Column -->
+            <div class="footer-column">
+                <h4>Contact Us</h4>
+                <ul>
+                    <li>+234 801 234 5678</li>
+                    <li>hello@chukskitchen.com</li>
+                    <li>123 Taste Blvd, Lagos, Nigeria</li>
+                </ul>
+            </div>
+
+            <!-- Social Media Column -->
+            <div class="footer-column">
+                <h4>Follow Us</h4>
+                <ul>
+                    <li><a href="#">Facebook</a></li>
+                    <li><a href="#">Twitter</a></li>
+                    <li><a href="#">LinkedIn</a></li>
+                    <li><a href="#">Instagram</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <!-- Scroll to Top Button -->
+        <button class="scroll-top" id="scrollTop">↑</button>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
